@@ -268,10 +268,10 @@ body {
 
 /* About Me Window */
 .about-window {
-    top: 28px;
-    left: 628px;
-    width: 460px;
-    height: 374px;
+    top: 99px;
+    left: 526px;
+    width: 655px;
+    height: 342px;
     z-index: 12;
 }
 
@@ -326,10 +326,10 @@ body {
 
 /* Work Window */
 .work-window {
-    top: 315px;
-    left: -71px;
-    width: 741px;
-    height: 847px;
+    top: 331px;
+    left: -172px;
+    width: 700px;
+    height: 952px;
     z-index: 8;
 }
 
@@ -378,7 +378,7 @@ body {
 
 /* Links Window */
 .links-window {
-    top: 479px;
+    top: 513px;
     left: 863px;
     width: 561px;
     height: 284px;
@@ -456,10 +456,10 @@ body {
 
 /* Popup Window */
 .popup-window {
-    top: 870px;
-    left: 431px;
-    width: 397px;
-    height: 378px;
+    top: 1143px;
+    left: 342px;
+    width: 470px;
+    height: 320px;
     z-index: 15;
     background-color: #E6F3FF;
     border-color: #4A90E2;
@@ -514,10 +514,10 @@ body {
 
 /* Office Hours Window */
 .office-window {
-    top: 1018px;
-    left: 1023px;
-    width: 414px;
-    height: 242px;
+    top: 1274px;
+    left: 1181px;
+    width: 246px;
+    height: 216px;
     z-index: 11;
 }
 

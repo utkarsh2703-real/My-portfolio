@@ -7,11 +7,11 @@
 
   // Default layout (used if nothing saved yet)
   const DEFAULT_LAYOUT = {
-    work:    { left: -71,  top: 315,  width: 741, height: 847 },
-    about:   { left: 628, top: 28,   width: 460, height: 374 },
-    links:   { left: 863, top: 479,  width: 561, height: 284 },
-    previous:{ left: 431, top: 870,  width: 397, height: 378 },
-    office:  { left: 1023, top: 1018, width: 414, height: 242 }
+    work:    { left: -172, top: 331,  width: 700, height: 952 },
+    about:   { left: 526,  top: 99,   width: 655, height: 342 },
+    links:   { left: 863,  top: 513,  width: 561, height: 284 },
+    previous:{ left: 342,  top: 1143, width: 470, height: 320 },
+    office:  { left: 1181, top: 1274, width: 246, height: 216 }
   };
 
   function loadLayout() {
