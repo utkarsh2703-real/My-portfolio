@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Books - Utkarsh Rampal</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-left">
+            <span class="logo">UTKARSHRAMPAL.COM</span>
+        </div>
+        <div class="nav-right">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="not-design.html" class="nav-link">NOT DESIGN</a>
+            <a href="#" class="nav-link">READ.CV</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Books Window -->
+        <div class="browser-window books-window" data-window-id="books">
+            <div class="browser-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+                <div class="window-title">BOOKS</div>
+            </div>
+            <div class="browser-content">
+                <h1>BOOKS</h1>
+                <div class="books-table-container">
+                    <div class="books-table">
+                        <div class="book-row" data-title="Deep Work" data-summary="The book opens by contrasting 'deep work' (cognitively demanding, focused work that creates lasting value) with 'shallow work' (emails, meetings, admin, scrolling). Newport argues that deep work is becoming rarer in the modern distracted world but at the same time more valuable, making it a kind of superpower for those who cultivate it.&#10;&#10;He sets out rules and strategies:&#10;&#10;Work Deeply – Create rituals, cut distractions, and treat focus like a muscle you train. (Examples: setting work hours, using grand gestures like J.K. Rowling renting a hotel room to finish Harry Potter).&#10;&#10;Embrace Boredom – Don't fill every idle second with stimuli; train your brain to tolerate boredom so focus can be sustained.&#10;&#10;Quit Social Media – Be ruthless with your attention; if a tool doesn't provide substantial value, abandon it.&#10;&#10;Drain the Shallows – Reduce or eliminate shallow tasks; schedule your day so every minute has a plan.&#10;&#10;Memorable examples include Carl Jung retreating to his stone tower to think, Bill Gates' 'Think Weeks,' and how great thinkers structure solitude. Newport stresses attention residue (when you switch tasks, your mind lingers on the last one) as a major productivity killer. The end message: deep work isn't just about output — it's about living a life of meaning through focus.">
+                            <div class="book-image">
+                                <img src="assets/books/Deepwork-book.png" alt="Deep Work Book Cover">
+                            </div>
+                            <div class="book-info">
+                                <h4>Deep Work <span class="finish-date">• Finished August 16, 2025</span></h4>
+                                <p class="one-liner">Deep Work: This book taught me that my best ideas come when I guard my focus like treasure.</p>
+                            </div>
+                        </div>
+
+                        <div class="book-row" data-title="Outliers" data-summary="This book flips the usual idea of success being purely individual effort. Gladwell argues that success is a product of opportunity, culture, and hidden advantages, not just talent.&#10;&#10;Key themes and stories:&#10;&#10;The Matthew Effect: Success compounds. Example: Canadian hockey players are disproportionately born in January–March, giving them small age advantages that compound into huge career opportunities.&#10;&#10;10,000-Hour Rule: Mastery requires massive, deliberate practice. The Beatles playing endless gigs in Hamburg and Bill Gates' access to a computer terminal in high school are iconic illustrations.&#10;&#10;Timing Matters: Being born at the right time in history opens doors (e.g., Gates and Jobs being born in the mid-1950s, just as personal computing was taking off).&#10;&#10;Cultural Legacy: Your background shapes behavior. Example: Korean Air pilots once plagued by crashes due to hierarchical culture, which was later reformed. Or Asian rice farmers' culture of diligence influencing math success.&#10;&#10;Meaning of Work: Success also connects to meaningful effort. Gladwell compares garment workers in New York, who toiled long but meaningful hours, creating paths for their children's advancement.&#10;&#10;The book closes with the story of Gladwell's own family, showing how opportunity, legacy, and timing intertwined in their lives. His core thesis: success is not simply what people do — it's also where and when they are, and what cultural legacies they inherit.">
+                            <div class="book-image">
+                                <img src="assets/books/Outlier-book.png" alt="Outliers Book Cover">
+                            </div>
+                            <div class="book-info">
+                                <h4>Outliers</h4>
+                                <p class="one-liner">Outliers: This one reminded me that success isn't just hard work — it's also timing, culture, and the chances you grab.</p>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom spacer -->
+    <div style="height: 600px; width: 100%;"></div>
+
+    <!-- Modal for book summaries -->
+    <div class="modal-overlay" id="book-modal" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="book-modal-title">
+            <div class="modal-header">
+                <h3 id="book-modal-title">Book Title</h3>
+                <button class="modal-close" aria-label="Close">×</button>
+            </div>
+            <div class="modal-body">
+                <p id="book-modal-summary"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom ticker -->
+    <div class="ticker">
+        <div class="ticker-content">
+            <span>MOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES • PLAYING: HADES II, ON PC • READING: THE HIDDEN GIRL AND OTHER STORIES, BY KEN LIU • LISTENING TO: THE GOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES</span>
+        </div>
+    </div>
+
+    <script src="books.js"></script>
+</body>
+</html>
+
