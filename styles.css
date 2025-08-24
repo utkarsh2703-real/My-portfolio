@@ -307,7 +307,6 @@ body {
     font-size: 16px;
     font-weight: 400;
     cursor: pointer;
-    transition: all 0.2s;
     letter-spacing: 1px;
 }
 
@@ -325,6 +324,12 @@ body {
 .btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(139, 69, 19, 0.2);
+}
+
+/* Button links */
+.btn[href] {
+    text-decoration: none;
+    display: inline-block;
 }
 
 /* Work Window */
@@ -420,7 +425,6 @@ body {
     border-radius: 12px;
     background-color: #F5E6D3;
     position: relative;
-    transition: all 0.2s;
 }
 
 .social-icon:hover {
@@ -522,6 +526,175 @@ body {
     width: 246px;
     height: 216px;
     z-index: 11;
+}
+
+/* Quotes Window */
+.quotes-window {
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1200px;
+    height: auto;
+    min-height: 1000px;
+    z-index: 15;
+    /* Disable global browser-window transition for this window */
+    transition: none;
+}
+
+/* Keep quotes window static on hover */
+.quotes-window:hover {
+    transform: translateX(-50%);
+    box-shadow: 
+        0 12px 40px rgba(139, 69, 19, 0.25),
+        0 4px 16px rgba(139, 69, 19, 0.15),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.quotes-tabs {
+    display: flex;
+    gap: 0;
+    flex: 1;
+    justify-content: center;
+}
+
+.quote-tab {
+    padding: 8px 16px;
+    margin: 0 4px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+    color: white;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.quote-tab:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.quote-tab.active {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Quote Grid Layout */
+.quotes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    padding: 24px;
+}
+
+.quote-square {
+    background-color: #FFF8F0;
+    border: 3px solid #D4A574;
+    border-radius: 12px;
+    padding: 36px;
+    text-align: center;
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    /* No transitions - completely static */
+}
+
+/* Removed gradient overlay to prevent any visual movement */
+
+/* Remove all hover effects that cause movement */
+.quote-square:hover {
+    /* Completely static - no effects at all */
+}
+
+/* Individual Quote Square Colors */
+.quote-1 {
+    border-color: #FF6B6B;
+    background-color: #FFF5F5;
+}
+
+.quote-2 {
+    border-color: #4ECDC4;
+    background-color: #F0FFFD;
+}
+
+.quote-3 {
+    border-color: #45B7D1;
+    background-color: #F0F8FF;
+}
+
+.quote-4 {
+    border-color: #96CEB4;
+    background-color: #F0FFF0;
+}
+
+.quote-5 {
+    border-color: #FFB74D;
+    background-color: #FFF8F0;
+}
+
+.quote-6 {
+    border-color: #BA68C8;
+    background-color: #FDF0FF;
+}
+
+.quote-7 {
+    border-color: #8D6E63;
+    background-color: #FFF3E0;
+}
+
+/* Quote Content */
+.quote-content {
+    display: none;
+}
+
+.quote-content.active {
+    display: block;
+}
+
+.quote-content h1 {
+    font-family: 'VT323', 'Courier Prime', monospace;
+    font-size: 42px;
+    font-weight: 400;
+    color: #8B4513;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.quote-square blockquote {
+    font-size: 18px;
+    color: #8B4513;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    font-style: italic;
+    quotes: """ """;
+}
+
+.quote-square blockquote::before {
+    content: open-quote;
+    font-size: 28px;
+    color: #D4A574;
+    margin-right: 8px;
+}
+
+.quote-square blockquote::after {
+    content: close-quote;
+    font-size: 28px;
+    color: #D4A574;
+    margin-left: 8px;
+}
+
+.quote-square cite {
+    font-size: 14px;
+    color: #A0522D;
+    font-weight: 600;
+    font-style: normal;
 }
 
 .office-window h3 {
@@ -627,6 +800,18 @@ body {
         bottom: -40px;
         left: 30px;
     }
+    
+    /* Quotes responsive for medium screens */
+    .quotes-window {
+        width: 90%;
+        left: 5%;
+        transform: none;
+    }
+    
+    .quotes-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 15px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -654,5 +839,39 @@ body {
     
     .ticker-content {
         font-size: 10px;
+    }
+    
+    /* Quotes responsive */
+    .quotes-window {
+        width: 95%;
+        height: auto;
+        min-height: 500px;
+        left: 2.5%;
+        transform: none;
+    }
+    
+    .quotes-tabs {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    
+    .quote-tab {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+    
+    .quotes-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .quote-square {
+        padding: 25px 20px;
+        min-height: 180px;
+    }
+    
+    .quote-content h1 {
+        font-size: 32px;
     }
 }
