@@ -1,0 +1,17 @@
+# Ignore Vercel metadata and git
+.vercel/
+.git/
+
+# macOS
+**/.DS_Store
+
+# Logs
+**/*.log
+
+# Local dev caches
+**/.cache/
+
+# Next.js app (not used for this static deploy)
+my-protfolio/.next/
+my-protfolio/node_modules/
+my-protfolio/.vercel/

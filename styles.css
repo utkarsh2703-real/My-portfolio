@@ -76,6 +76,12 @@ body {
     margin: 0 auto;
 }
 
+/* Bottom spacer element (desktop default) */
+.bottom-spacer {
+    height: 600px;
+    width: 100%;
+}
+
 /* Page-end spacer removed - now handled by padding-bottom */
 
 /* Browser window base styles */
@@ -814,25 +820,133 @@ body {
     }
 }
 
+/* Stack layout earlier for tablets and small laptops */
+@media (max-width: 1100px) {
+    body {
+        padding-bottom: 56px;
+    }
+
+    .logo {
+        position: static;
+        left: auto;
+        top: auto;
+    }
+
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .browser-window {
+        position: static;
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+
+    .browser-window:hover {
+        transform: none;
+        box-shadow: 
+            0 12px 40px rgba(139, 69, 19, 0.25),
+            0 4px 16px rgba(139, 69, 19, 0.15),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+
+    .work-window .browser-content {
+        padding-bottom: 20px;
+    }
+
+    .avatar {
+        position: static;
+        width: 180px;
+        height: 180px;
+        margin: 10px auto 0;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+
+    .bottom-spacer {
+        height: 160px;
+    }
+
+    /* Typography scale for tablets */
+    .about-window h1 { font-size: 36px; }
+    .about-window p { font-size: 16px; }
+    .work-window h2 { font-size: 32px; }
+    .work-window p { font-size: 18px; }
+    .links-window h3 { font-size: 20px; }
+    .links-window p { font-size: 13px; }
+}
+
 @media (max-width: 768px) {
+    body {
+        /* Prevent content from hiding behind the fixed ticker */
+        padding-bottom: 56px;
+    }
+
     .header {
         padding: 15px 20px;
         flex-direction: column;
         gap: 15px;
+    }
+
+    /* Make the fixed logo behave normally on phones */
+    .logo {
+        position: static;
+        left: auto;
+        top: auto;
     }
     
     .nav-right {
         gap: 20px;
     }
     
+    /* Stack windows in normal document flow */
+    .main-content {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .browser-window {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    /* Disable hover lift on touch devices to avoid layout jumps */
+    .browser-window:hover {
+        transform: none;
+        box-shadow: 
+            0 12px 40px rgba(139, 69, 19, 0.25),
+            0 4px 16px rgba(139, 69, 19, 0.15),
+            inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+
     .browser-content {
         padding: 20px;
+    }
+
+    /* Reduce extra bottom padding used for desktop avatar layout */
+    .work-window .browser-content {
+        padding-bottom: 20px;
     }
     
     .social-links {
         justify-content: center;
     }
     
+    /* Make avatar fluid and centered */
+    .avatar {
+        position: static;
+        width: 160px;
+        height: 160px;
+        margin: 12px auto 0;
+    }
+
     .office-buttons {
         flex-direction: column;
     }
@@ -840,6 +954,19 @@ body {
     .ticker-content {
         font-size: 10px;
     }
+
+    /* Smaller bottom spacer on phones */
+    .bottom-spacer {
+        height: 120px;
+    }
+
+    /* Typography scale for phones */
+    .about-window h1 { font-size: 30px; }
+    .about-window p { font-size: 15px; }
+    .work-window h2 { font-size: 28px; }
+    .work-window p { font-size: 16px; }
+    .links-window h3 { font-size: 18px; }
+    .links-window p { font-size: 12px; }
     
     /* Quotes responsive */
     .quotes-window {
