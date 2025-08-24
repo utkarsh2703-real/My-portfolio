@@ -100,13 +100,15 @@ body {
         inset 0 1px 0 rgba(255, 255, 255, 0.6);
 }
 
-/* Dragging state */
+/* Dragging state temporarily disabled
 .browser-window.dragging {
     transition: none;
     cursor: move;
     opacity: 0.98;
 }
+*/
 
+/* Resize handle temporarily disabled
 .browser-window .resize-handle {
     position: absolute;
     right: 6px;
@@ -118,6 +120,7 @@ body {
     border-radius: 2px;
     cursor: nwse-resize;
 }
+*/
 
 .browser-header {
     background-color: #E8D5B7;

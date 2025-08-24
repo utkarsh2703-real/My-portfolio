@@ -38,10 +38,10 @@
       if (typeof s.width === 'number') win.style.width = s.width + 'px';
       if (typeof s.height === 'number') win.style.height = s.height + 'px';
     }
-    // Add resize handle
-    const rh = document.createElement('div');
-    rh.className = 'resize-handle';
-    win.appendChild(rh);
+    // Resize functionality temporarily disabled
+    // const rh = document.createElement('div');
+    // rh.className = 'resize-handle';
+    // win.appendChild(rh);
   });
 
   // Utilities
@@ -130,9 +130,10 @@
     drag = null;
   }
 
-  document.addEventListener('pointerdown', onPointerDown);
-  document.addEventListener('pointermove', onPointerMove);
-  document.addEventListener('pointerup', onPointerUp);
+  // Dragging temporarily disabled - windows are now fixed in position
+  // document.addEventListener('pointerdown', onPointerDown);
+  // document.addEventListener('pointermove', onPointerMove);
+  // document.addEventListener('pointerup', onPointerUp);
 })();
 
 
