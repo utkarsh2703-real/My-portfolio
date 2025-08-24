@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Not Design Stuff</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="header">
+    <div class="nav-left">
+      <span class="logo">UTKARSHRAMPAL.COM</span>
+    </div>
+    <div class="nav-right">
+      <a href="index.html" class="nav-link">HOME</a>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- Section 1: Food -->
+    <section class="browser-window ndw ndw-orange" style="top: 80px; left: 60px; width: 1050px;">
+      <div class="browser-header">
+        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
+        <div class="browser-tabs"><span class="tab">FOOD</span><span class="tab-divider">GALLERY</span><span class="tab-divider">VIEW</span></div>
+      </div>
+      <div class="browser-content">
+        <h3 class="nd-title">I'M INTO FOOD</h3>
+        <p class="nd-desc">I mostly enjoy cooking meals for my friends and family, but I also write recipes. Drop your images into the gallery below.</p>
+        <div class="nd-gallery" data-gallery="food">
+          <!-- Add 8–10 <img src="assets/your-file.png" alt="..."/> here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Motion -->
+    <section class="browser-window ndw ndw-orange" style="top: 360px; left: 80px; width: 1020px;">
+      <div class="browser-header">
+        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
+        <div class="browser-tabs"><span class="tab">MOTION</span><span class="tab-divider">GALLERY</span></div>
+      </div>
+      <div class="browser-content">
+        <h3 class="nd-title">I ALSO LIKE BEING IN MOTION</h3>
+        <p class="nd-desc">Hiking, climbing, surfing — add photos to the strip below.</p>
+        <div class="nd-gallery" data-gallery="motion"></div>
+      </div>
+    </section>
+
+    <!-- Section 3: Drawing/Painting -->
+    <section class="browser-window ndw ndw-green" style="top: 640px; left: 120px; width: 980px;">
+      <div class="browser-header">
+        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
+        <div class="browser-tabs"><span class="tab">ART</span><span class="tab-divider">SKETCHES</span></div>
+      </div>
+      <div class="browser-content">
+        <h3 class="nd-title">I USED TO DRAW AND PAINT</h3>
+        <p class="nd-desc">Old sketchbook/paintings – add them here when you have them.</p>
+        <div class="nd-gallery" data-gallery="art"></div>
+      </div>
+    </section>
+
+    <!-- Section 4: Stories/Instagram -->
+    <section class="browser-window ndw ndw-blue" style="top: 980px; left: 100px; width: 1000px;">
+      <div class="browser-header">
+        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
+        <div class="browser-tabs"><span class="tab">STORIES</span><span class="tab-divider">GALLERY</span></div>
+      </div>
+      <div class="browser-content">
+        <h3 class="nd-title">& I SHARE THE REST OF MY NONSENSE ON MY STORIES</h3>
+        <p class="nd-desc">Personal life bits go here. Add your screenshots/photos below.</p>
+        <div class="nd-gallery" data-gallery="stories"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // Simple helper to make image strips with consistent sizing once you drop assets in
+    document.querySelectorAll('.nd-gallery').forEach(g => {
+      g.style.display = 'grid';
+      g.style.gridAutoFlow = 'column';
+      g.style.gridAutoColumns = '140px';
+      g.style.gap = '16px';
+      g.style.alignItems = 'center';
+      g.style.overflowX = 'auto';
+      g.style.padding = '8px 0';
+    });
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rachel's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-left">
+            <span class="logo">UTKARSHRAMPAL.COM</span>
+        </div>
+        <div class="nav-right">
+            <a href="not-design.html" class="nav-link">NOT DESIGN</a>
+            <a href="#" class="nav-link">READ.CV</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Me Window -->
+        <div class="browser-window about-window" data-window-id="about">
+            <div class="browser-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+                <div class="address-bar">
+                    <input type="text" value="https://about.me" readonly>
+                    <button class="go-button">GO</button>
+                </div>
+            </div>
+            <div class="browser-content">
+                <h1>ABOUT ME</h1>
+                <p>Utkarsh Rampal here — I like startups, hard problems, and the messy process of turning ideas into reality</p>
+                <div class="action-buttons">
+                    <button class="btn primary">BOOKS</button>
+                    <button class="btn secondary">QUOTES</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Work Experience Window -->
+        <div class="browser-window work-window" data-window-id="work">
+            <div class="browser-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+                <div class="browser-tabs">
+                    <span class="tab">DESIGN.CC</span>
+                    <span class="tab-divider">FILE</span>
+                    <span class="tab-divider">EDIT</span>
+                    <span class="tab-divider">OBJECT</span>
+                </div>
+            </div>
+            <div class="browser-content">
+                <h2>Things I am doing</h2>
+                <p>By daylight (and sometimes way past midnight) I’m building Voxis — my attempt to give small businesses an AI-powered CFO that never sleeps, never complains, and probably drinks less coffee than me.</p>
+
+                <p>In my “student life DLC,” I’m studying engineering while also trying to sneak into the worlds of cybersecurity and machine learning. Basically, I’m training to become the kind of person who can both build the system and then hack into it “just for fun.”</p>
+
+                <p>I’ve dabbled with more side quests than I can count: from designing scrappy startup ideas that may or may not belong in a hackathon, to obsessing over whether my ML models are learning or just politely pretending.</p>
+
+                <p>When I’m not debugging code or overthinking business models, I’m usually either lifting weights, reading books like CEOs do (one eye on the text, the other on future billions), or trying to convince my friends that “yes, AI can also recommend the best barrito bowls in town.”</p>
+
+                <p>My real alignment problem: making sure Voxis aligns with both market demand and the three hours of sleep I get before class.</p>
+
+                <div class="avatar">
+                    <img src="assets/My-Image.png" alt="Avatar">
+                </div>
+            </div>
+        </div>
+
+        <!-- Links Window -->
+        <div class="browser-window links-window" data-window-id="links">
+            <div class="browser-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+                <div class="window-title">LINKS</div>
+            </div>
+            <div class="browser-content">
+                <h3>Me, elsewhere</h3>
+                <p>If you want to find me on the interwebs, I've got a bunch of links for you below. Explore them at your own peril.</p>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/utkarsh.rampal?igsh=MWllNGIxMjF2YXhreQ==" class="social-link" aria-label="Instagram" target="_blank">
+                        <div class="social-icon instagram"></div>
+                    </a>
+                    <a href="https://x.com/rampal_utkarsh" class="social-link" aria-label="X (Twitter)" target="_blank">
+                        <div class="social-icon twitter"></div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/utkarsh-rampal-897a991a6/" class="social-link" aria-label="LinkedIn" target="_blank">
+                        <div class="social-icon linkedin"></div>
+                    </a>
+                    <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="social-link" aria-label="Email">
+                        <div class="social-icon email"></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Previous Versions Popup -->
+        <div class="browser-window popup-window" data-window-id="previous">
+            <div class="browser-header popup-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+            </div>
+            <div class="browser-content popup-content">
+                <h3>ESSAY</h3>
+                <p>These are my essays — notes on what I'm building, learning, and noticing along the way.</p>
+                <button class="btn popup-btn"><img src="assets/essay-button.png" alt="Essay Button" style="width: 60px; height: 60px;"></button>
+            </div>
+        </div>
+
+        <!-- Office Hours Window -->
+        <div class="browser-window office-window" data-window-id="office">
+            <div class="browser-header">
+                <div class="browser-controls">
+                    <span class="control red"></span>
+                    <span class="control yellow"></span>
+                    <span class="control green"></span>
+                </div>
+            </div>
+            <div class="browser-content">
+                <h3>OFFICE HOURS</h3>
+                <p>Want to chat? I'm here.</p>
+                <div class="office-buttons">
+                    <button class="btn outline">CALENDLY</button>
+                    <button class="btn primary">FAQ</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom spacer -->
+    <div style="height: 600px; width: 100%;"></div>
+
+    <!-- Bottom ticker -->
+    <div class="ticker">
+        <div class="ticker-content">
+            <span>MOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES • PLAYING: HADES II, ON PC • READING: THE HIDDEN GIRL AND OTHER STORIES, BY KEN LIU • LISTENING TO: THE GOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES</span>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
