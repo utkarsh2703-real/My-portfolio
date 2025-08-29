@@ -90,6 +90,8 @@ body {
     border: 3px solid #D4A574;
     border-radius: 12px;
     position: absolute;
+    min-width: 280px;
+    min-height: 180px;
     box-shadow: 
         0 12px 40px rgba(139, 69, 19, 0.25),
         0 4px 16px rgba(139, 69, 19, 0.15),
@@ -210,9 +212,9 @@ body {
     line-height: 32px; /* vertical align to 32px height measured */
     opacity: 0.9;
 }
-/* Measured inter-label gaps: DESIGN.CC→FILE = 1px, others = 19px */
-.browser-tabs .tab { margin-right: 1px; }
-.browser-tabs .tab-divider { margin-right: 19px; }
+/* Responsive inter-label gaps that scale with viewport */
+.browser-tabs .tab { margin-right: max(1px, 0.07vw); }
+.browser-tabs .tab-divider { margin-right: max(19px, 1.3vw); }
 .browser-tabs .tab-divider:last-child { margin-right: 0; }
 
 /* Slightly tighter header for work window so the 32px labels feel centered */
@@ -221,7 +223,7 @@ body {
 /* Exact tab metrics (no custom font family) */
 .work-window .browser-tabs {
     gap: 0;
-    font-size: 18px;
+    font-size: clamp(14px, 1.25vw, 18px);
     font-weight: 400;
     line-height: 24px;
     letter-spacing: 0;
@@ -237,9 +239,9 @@ body {
     border: 0;
 }
 
-/* Measured inter-label gaps */
-.work-window .browser-tabs .tab { margin-right: 1px; }
-.work-window .browser-tabs .tab-divider { margin-right: 19px; }
+/* Responsive inter-label gaps for work window */
+.work-window .browser-tabs .tab { margin-right: max(1px, 0.07vw); }
+.work-window .browser-tabs .tab-divider { margin-right: max(19px, 1.3vw); }
 .work-window .browser-tabs .tab-divider:last-child { margin-right: 0; }
 
 .window-title {
@@ -277,10 +279,10 @@ body {
 
 /* About Me Window */
 .about-window {
-    top: 99px;
-    left: 526px;
-    width: 655px;
-    height: 342px;
+    top: 7vh;
+    left: 36.5vw;
+    width: min(655px, 45.5vw);
+    height: min(342px, 25vh);
     z-index: 12;
 }
 
@@ -340,10 +342,10 @@ body {
 
 /* Work Window */
 .work-window {
-    top: 331px;
-    left: -172px;
-    width: 700px;
-    height: 952px;
+    top: 23vh;
+    left: -12vw;
+    width: min(700px, 48.5vw);
+    height: min(952px, 68vh);
     z-index: 8;
 }
 
@@ -392,10 +394,10 @@ body {
 
 /* Links Window */
 .links-window {
-    top: 513px;
-    left: 863px;
-    width: 561px;
-    height: 284px;
+    top: 36vh;
+    left: 60vw;
+    width: min(561px, 39vw);
+    height: min(284px, 20vh);
     z-index: 10;
 }
 
@@ -469,10 +471,10 @@ body {
 
 /* Popup Window */
 .popup-window {
-    top: 1143px;
-    left: 342px;
-    width: 470px;
-    height: 320px;
+    top: 81vh;
+    left: 23.8vw;
+    width: min(470px, 32.6vw);
+    height: min(320px, 23vh);
     z-index: 15;
     background-color: #E6F3FF;
     border-color: #4A90E2;
@@ -527,10 +529,10 @@ body {
 
 /* Office Hours Window */
 .office-window {
-    top: 1274px;
-    left: 1181px;
-    width: 246px;
-    height: 216px;
+    top: 90vh;
+    left: 82vw;
+    width: min(246px, 17vw);
+    height: min(216px, 15vh);
     z-index: 11;
 }
 
@@ -742,10 +744,7 @@ body {
 
 /* Removed gradient overlay to prevent any visual movement */
 
-/* Remove all hover effects that cause movement */
-.quote-square:hover {
-    /* Completely static - no effects at all */
-}
+/* Remove all hover effects that cause movement - quotes are completely static */
 
 /* Individual Quote Square Colors */
 .quote-1 {
@@ -972,37 +971,42 @@ body {
     
     .browser-window {
         position: absolute;
-        max-width: 700px;
     }
     
+    /* Maintain responsive positioning but adjust for smaller screens */
     .about-window {
-        top: 50px;
-        right: 50px;
-        width: 350px;
+        top: 6vh;
+        left: 32vw;
+        width: min(500px, 42vw);
+        height: min(320px, 24vh);
     }
     
     .work-window {
-        top: 180px;
-        left: 30px;
-        width: 450px;
+        top: 20vh;
+        left: -8vw;
+        width: min(600px, 46vw);
+        height: min(800px, 60vh);
     }
     
     .links-window {
-        top: 120px;
-        right: 20px;
-        width: 300px;
+        top: 32vh;
+        left: 55vw;
+        width: min(450px, 38vw);
+        height: min(260px, 19vh);
     }
     
     .popup-window {
-        top: 350px;
-        right: 80px;
-        width: 280px;
+        top: 70vh;
+        left: 20vw;
+        width: min(380px, 30vw);
+        height: min(280px, 20vh);
     }
     
     .office-window {
-        bottom: 80px;
-        right: 40px;
-        width: 250px;
+        top: 80vh;
+        left: 75vw;
+        width: min(220px, 18vw);
+        height: min(190px, 14vh);
     }
     
     .avatar {
