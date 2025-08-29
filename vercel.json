@@ -28,6 +28,14 @@
       "dest": "/$1"
     }
   ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.utkarshrampal.com" }],
+      "destination": "https://utkarshrampal.com/:path*",
+      "permanent": true
+    }
+  ],
   "functions": {},
   "ignorePatterns": [
     "my-protfolio/**/*",
