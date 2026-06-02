@@ -53,151 +53,269 @@
     }
     </script>
 </head>
-<body>
-    <!-- Header Navigation -->
-    <header class="header">
-        <div class="nav-left">
-            <span class="logo">UTKARSHRAMPAL.COM</span>
-        </div>
-        <div class="nav-right">
-            <a href="not-design.html" class="nav-link">NOT DESIGN</a>
-            <a href="#" class="nav-link">READ.CV</a>
-        </div>
+<body class="modern-home">
+    <header class="os-header">
+        <a class="os-brand" href="index.html">Utkarsh Rampal</a>
+        <nav class="os-nav" aria-label="Primary navigation">
+            <a href="#work">Work</a>
+            <a href="#lab">Lab</a>
+            <a href="books.html">Books</a>
+            <a href="not-design.html">Life</a>
+            <a href="https://www.linkedin.com/in/utkarsh-rampal-897a991a6/" target="_blank" rel="noopener">Contact</a>
+        </nav>
     </header>
 
-    <!-- Main Content -->
-    <main class="main-content">
-        <!-- About Me Window -->
-        <div class="browser-window about-window" data-window-id="about">
-            <div class="browser-header">
-                <div class="browser-controls">
-                    <span class="control red"></span>
-                    <span class="control yellow"></span>
-                    <span class="control green"></span>
+    <main class="os-shell">
+        <section class="hero-grid" aria-labelledby="intro-title">
+            <div class="hero-copy">
+                <p class="eyebrow">Engineering student / founder-builder / applied AI</p>
+                <h1 id="intro-title">Real problems don't come with clean APIs. Good thing I like messy.</h1>
+                <p class="hero-lede">I am building Voxis, an AI finance copilot for small businesses, while studying engineering and exploring the edges of machine learning, cybersecurity, and startup execution.</p>
+                <div class="hero-actions">
+                    <a class="os-button primary" href="#work">View Work</a>
+                    <a class="os-button secondary" href="quotes.html">Read Notes</a>
                 </div>
-                <div class="address-bar">
-                    <input type="text" value="https://about.me" readonly>
-                    <button class="go-button">GO</button>
+                <div class="status-console" aria-label="Current focus">
+                    <div>
+                        <span>building</span>
+                        <strong>Voxis</strong>
+                    </div>
+                    <div>
+                        <span>focus</span>
+                        <strong>AI finance tools</strong>
+                    </div>
+                    <div>
+                        <span>learning</span>
+                        <strong>security + ML</strong>
+                    </div>
+                    <div>
+                        <span>status</span>
+                        <strong>shipping</strong>
+                    </div>
+                </div>
+                <div class="command-line" aria-label="Live build log">
+                    <span class="command-prompt">&gt;</span>
+                    <span class="command-text">building voxis...</span>
+                    <span class="command-cursor"></span>
                 </div>
             </div>
-            <div class="browser-content">
-                <h1>ABOUT ME</h1>
-                <p>Utkarsh Rampal here — I like startups, hard problems, and the messy process of turning ideas into reality</p>
-                <div class="action-buttons">
-                    <a href="books.html" class="btn primary">BOOKS</a>
-                    <a href="quotes.html" class="btn secondary">QUOTES</a>
-                </div>
-            </div>
-        </div>
 
-        <!-- Work Experience Window -->
-        <div class="browser-window work-window" data-window-id="work">
-            <div class="browser-header">
-                <div class="browser-controls">
-                    <span class="control red"></span>
-                    <span class="control yellow"></span>
-                    <span class="control green"></span>
+            <aside class="profile-panel" aria-label="Profile summary">
+                <div class="builder-engine" aria-hidden="true">
+                    <canvas class="portfolio-engine-canvas"></canvas>
+                    <div class="engine-overlay">
+                        <span>Live portfolio engine</span>
+                        <strong>Founder OS</strong>
+                    </div>
                 </div>
-                <div class="browser-tabs">
-                    <span class="tab">DESIGN.CC</span>
-                    <span class="tab-divider">FILE</span>
-                    <span class="tab-divider">EDIT</span>
-                    <span class="tab-divider">OBJECT</span>
+                <div>
+                    <p class="panel-label">Currently</p>
+                    <h2>Building Voxis</h2>
+                    <p>AI-powered finance clarity for small businesses that need better decisions without hiring a full finance team.</p>
+                </div>
+                <div class="signal-list">
+                    <span>AI products</span>
+                    <span>Cybersecurity</span>
+                    <span>Machine learning</span>
+                    <span>Startups</span>
+                </div>
+                <div class="lawn-widget" aria-label="Tiny lawn mower animation">
+                    <div class="lawn-stage" aria-hidden="true">
+                        <svg class="name-lawn-svg" viewBox="0 0 460 176" role="img" aria-label="A mower cuts the name Utkarsh into a small lawn">
+                            <defs>
+                                <pattern id="grass-stripes" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(16)">
+                                    <rect width="10" height="10" fill="#3aa866"></rect>
+                                    <path d="M0 4 H10" stroke="#2b9154" stroke-width="2" opacity="0.7"></path>
+                                </pattern>
+                                <filter id="soft-lawn-shadow" x="-20%" y="-20%" width="140%" height="140%">
+                                    <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#16201d" flood-opacity="0.18"></feDropShadow>
+                                </filter>
+                                <path id="utkarsh-mow-path" pathLength="1" d="M38 36 L38 92 Q38 112 58 112 L68 112 Q88 112 88 92 L88 36 L104 36 L148 36 L126 36 L126 112 L126 36 L164 36 L164 112 L164 74 L204 36 L164 74 L208 112 L218 112 L244 36 L270 112 L259 82 L229 82 L284 82 L284 36 L314 36 Q338 36 338 58 Q338 78 314 78 L284 78 L312 78 L340 112 L350 108 Q392 118 398 101 Q404 84 380 78 Q362 75 352 68 Q336 56 350 43 Q365 30 386 42 L410 42 L410 112 L410 76 L446 76 L446 36 L446 112"></path>
+                            </defs>
+                            <rect class="lawn-shape" x="12" y="18" width="436" height="136" rx="44"></rect>
+                            <path class="name-path-guide" d="M38 36 L38 92 Q38 112 58 112 L68 112 Q88 112 88 92 L88 36 L104 36 L148 36 L126 36 L126 112 L126 36 L164 36 L164 112 L164 74 L204 36 L164 74 L208 112 L218 112 L244 36 L270 112 L259 82 L229 82 L284 82 L284 36 L314 36 Q338 36 338 58 Q338 78 314 78 L284 78 L312 78 L340 112 L350 108 Q392 118 398 101 Q404 84 380 78 Q362 75 352 68 Q336 56 350 43 Q365 30 386 42 L410 42 L410 112 L410 76 L446 76 L446 36 L446 112"></path>
+                            <path class="cut-name" pathLength="1" d="M38 36 L38 92 Q38 112 58 112 L68 112 Q88 112 88 92 L88 36 L104 36 L148 36 L126 36 L126 112 L126 36 L164 36 L164 112 L164 74 L204 36 L164 74 L208 112 L218 112 L244 36 L270 112 L259 82 L229 82 L284 82 L284 36 L314 36 Q338 36 338 58 Q338 78 314 78 L284 78 L312 78 L340 112 L350 108 Q392 118 398 101 Q404 84 380 78 Q362 75 352 68 Q336 56 350 43 Q365 30 386 42 L410 42 L410 112 L410 76 L446 76 L446 36 L446 112"></path>
+                            <g class="svg-mower">
+                                <rect x="-10" y="-8" width="22" height="16" rx="4"></rect>
+                                <rect x="-2" y="-13" width="14" height="9" rx="2"></rect>
+                                <path d="M-12 -5 L-22 -15" fill="none"></path>
+                                <circle cx="-7" cy="10" r="4"></circle>
+                                <circle cx="10" cy="10" r="4"></circle>
+                                <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" calcMode="paced">
+                                    <mpath href="#utkarsh-mow-path"></mpath>
+                                </animateMotion>
+                            </g>
+                        </svg>
+                        <div class="lawn-status">
+                            <span class="lawn-dot"></span>
+                            <span class="lawn-status-text">Mowing UTKARSH...</span>
+                        </div>
+                        <p class="lawn-reveal">Name mowed. Brand awareness has entered the lawn.</p>
+                    </div>
+                </div>
+            </aside>
+        </section>
+
+        <section class="feature-strip" aria-label="Quick facts">
+            <div>
+                <span class="metric">01</span>
+                <p>Product in progress: Voxis</p>
+            </div>
+            <div>
+                <span class="metric">04</span>
+                <p>Focus areas across AI, systems, security, and startups</p>
+            </div>
+            <div>
+                <span class="metric">Now</span>
+                <p>Studying engineering while shipping side projects</p>
+            </div>
+        </section>
+
+        <section class="section-block reveal-block" id="work">
+            <div class="section-heading">
+                <p class="eyebrow">Proof of work</p>
+                <h2>Systems I am building</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card featured reveal-block">
+                    <p class="card-kicker">Main venture</p>
+                    <h3>Voxis</h3>
+                    <p>An AI CFO concept for small businesses: understand cash flow, surface risks, and turn financial data into plain-language decisions.</p>
+                    <div class="product-console" aria-label="Voxis product preview">
+                        <div class="console-topline">
+                            <span>Voxis command center</span>
+                            <strong>Prototype</strong>
+                        </div>
+                        <div class="finance-grid">
+                            <div>
+                                <span>Runway</span>
+                                <strong class="metric-runway" data-target="14.2">0.0 mo</strong>
+                            </div>
+                            <div>
+                                <span>Cash risk</span>
+                                <strong class="risk-pill">Analyzing</strong>
+                            </div>
+                            <div>
+                                <span>Invoices</span>
+                                <strong class="metric-invoices" data-target="8">0 due</strong>
+                            </div>
+                        </div>
+                        <div class="dashboard-bars" aria-hidden="true">
+                            <span style="--h: 36%"></span>
+                            <span style="--h: 58%"></span>
+                            <span style="--h: 44%"></span>
+                            <span style="--h: 72%"></span>
+                            <span style="--h: 62%"></span>
+                            <span style="--h: 86%"></span>
+                            <span style="--h: 68%"></span>
+                        </div>
+                        <div class="insight-card">
+                            <span>AI summary</span>
+                            <p>Revenue is steady, but vendor spend spikes before payroll. Move payment terms by 7 days to protect cash.</p>
+                        </div>
+                    </div>
+                    <div class="tag-row">
+                        <span>AI</span>
+                        <span>Finance</span>
+                        <span>Small business</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-block">
+                    <p class="card-kicker">Learning track</p>
+                    <h3>Cybersecurity experiments</h3>
+                    <p>Hands-on security practice around systems thinking, threat modeling, and understanding how products break under pressure.</p>
+                    <div class="tag-row">
+                        <span>Security</span>
+                        <span>Systems</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal-block">
+                    <p class="card-kicker">Research habit</p>
+                    <h3>ML notebooks and prototypes</h3>
+                    <p>Small experiments for learning how models behave, where they fail, and how to turn promising demos into useful tools.</p>
+                    <div class="tag-row">
+                        <span>ML</span>
+                        <span>Prototyping</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block selected-work reveal-block">
+            <div class="section-heading">
+                <p class="eyebrow">Selected work</p>
+                <h2>Proof that I ship</h2>
+            </div>
+            <div class="work-list">
+                <article class="work-item reveal-block">
+                    <span class="work-index">01</span>
+                    <div>
+                        <h3>AI finance copilot</h3>
+                        <p>Designing the core Voxis experience around cash clarity, summaries, and decision support for small businesses.</p>
+                    </div>
+                    <span class="work-status">Building</span>
+                </article>
+                <article class="work-item reveal-block">
+                    <span class="work-index">02</span>
+                    <div>
+                        <h3>Portfolio engine</h3>
+                        <p>A personal site direction that turns projects, learning, and founder energy into a living interface.</p>
+                    </div>
+                    <span class="work-status">Prototype</span>
+                </article>
+                <article class="work-item reveal-block">
+                    <span class="work-index">03</span>
+                    <div>
+                        <h3>Security learning log</h3>
+                        <p>Mapping how systems fail, how attackers think, and how better product decisions reduce risk.</p>
+                    </div>
+                    <span class="work-status">Learning</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block lab-layout reveal-block" id="lab">
+            <div class="section-heading">
+                <p class="eyebrow">Personal lab</p>
+                <h2>A dive into my personal life</h2>
+            </div>
+            <div class="lab-card personal-archive">
+                <div class="personal-lab-visual" aria-hidden="true">
+                    <canvas class="personal-lab-canvas"></canvas>
+                    <div class="personal-lab-caption">
+                        <span>Memory atlas</span>
+                        <strong>Books / Quotes / Ideas</strong>
+                    </div>
+                </div>
+                <div class="personal-lab-copy">
+                    <p class="card-kicker">Inner world</p>
+                    <h3>Books, quotes, and the ideas shaping me</h3>
+                    <p>This part of the site should feel like opening a drawer into my life: what I read, lines I keep coming back to, half-formed thoughts, and the taste that quietly shapes what I build.</p>
+                    <div class="personal-signals">
+                        <span>Reading list</span>
+                        <span>Saved lines</span>
+                        <span>Life notes</span>
+                    </div>
+                    <div class="lab-links">
+                        <a href="books.html">Books</a>
+                        <a href="quotes.html">Quotes</a>
+                    </div>
                 </div>
             </div>
-            <div class="browser-content">
-                <h2>Things I am doing</h2>
-                <p>By daylight (and sometimes way past midnight) I’m building Voxis — my attempt to give small businesses an AI-powered CFO that never sleeps, never complains, and probably drinks less coffee than me.</p>
-
-                <p>In my “student life DLC,” I’m studying engineering while also trying to sneak into the worlds of cybersecurity and machine learning. Basically, I’m training to become the kind of person who can both build the system and then hack into it “just for fun.”</p>
-
-                <p>I’ve dabbled with more side quests than I can count: from designing scrappy startup ideas that may or may not belong in a hackathon, to obsessing over whether my ML models are learning or just politely pretending.</p>
-
-                <p>When I’m not debugging code or overthinking business models, I’m usually either lifting weights, reading books like CEOs do (one eye on the text, the other on future billions), or trying to convince my friends that “yes, AI can also recommend the best barrito bowls in town.”</p>
-
-                <p>My real alignment problem: making sure Voxis aligns with both market demand and the three hours of sleep I get before class.</p>
-
-                <div class="avatar">
-                    <img src="assets/My-Image.png" alt="Avatar">
-                </div>
+            <div class="now-card">
+                <p class="panel-label">Status</p>
+                <ul>
+                    <li>Building: Voxis</li>
+                    <li>Learning: applied AI and cybersecurity</li>
+                    <li>Reading: business, systems, and fiction</li>
+                </ul>
             </div>
-        </div>
-
-        <!-- Links Window -->
-        <div class="browser-window links-window" data-window-id="links">
-            <div class="browser-header">
-                <div class="browser-controls">
-                    <span class="control red"></span>
-                    <span class="control yellow"></span>
-                    <span class="control green"></span>
-                </div>
-                <div class="window-title">LINKS</div>
-            </div>
-            <div class="browser-content">
-                <h3>Me, elsewhere</h3>
-                <p>If you want to find me on the interwebs, I've got a bunch of links for you below. Explore them at your own peril.</p>
-                <div class="social-links">
-                    <a href="https://www.instagram.com/utkarsh.rampal?igsh=MWllNGIxMjF2YXhreQ==" class="social-link" aria-label="Instagram" target="_blank">
-                        <div class="social-icon instagram"></div>
-                    </a>
-                    <a href="https://x.com/rampal_utkarsh" class="social-link" aria-label="X (Twitter)" target="_blank">
-                        <div class="social-icon twitter"></div>
-                    </a>
-                    <a href="https://www.linkedin.com/in/utkarsh-rampal-897a991a6/" class="social-link" aria-label="LinkedIn" target="_blank">
-                        <div class="social-icon linkedin"></div>
-                    </a>
-                    <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" class="social-link" aria-label="Email">
-                        <div class="social-icon email"></div>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Previous Versions Popup -->
-        <div class="browser-window popup-window" data-window-id="previous">
-            <div class="browser-header popup-header">
-                <div class="browser-controls">
-                    <span class="control red"></span>
-                    <span class="control yellow"></span>
-                    <span class="control green"></span>
-                </div>
-            </div>
-            <div class="browser-content popup-content">
-                <h3>ESSAY</h3>
-                <p>These are my essays — notes on what I'm building, learning, and noticing along the way.</p>
-                <button class="btn popup-btn"><img src="assets/Essay-button.png" alt="Essay Button" style="width: 60px; height: 60px;"></button>
-            </div>
-        </div>
-
-        <!-- Office Hours Window -->
-        <div class="browser-window office-window" data-window-id="office">
-            <div class="browser-header">
-                <div class="browser-controls">
-                    <span class="control red"></span>
-                    <span class="control yellow"></span>
-                    <span class="control green"></span>
-                </div>
-            </div>
-            <div class="browser-content">
-                <h3>OFFICE HOURS</h3>
-                <p>Want to chat? I'm here.</p>
-                <div class="office-buttons">
-                    <button class="btn outline">CALENDLY</button>
-                    <button class="btn primary">FAQ</button>
-                </div>
-            </div>
-        </div>
+        </section>
     </main>
-
-    <!-- Bottom spacer -->
-    <div class="bottom-spacer"></div>
-
-    <!-- Bottom ticker -->
-    <div class="ticker">
-        <div class="ticker-content">
-            <span>MOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES • PLAYING: HADES II, ON PC • READING: THE HIDDEN GIRL AND OTHER STORIES, BY KEN LIU • LISTENING TO: THE GOOD WHALE, FROM SERIAL PRODUCTIONS & THE NEW YORK TIMES</span>
-        </div>
-    </div>
-    <script src="app.js"></script>
+    <script type="module" src="assets/portfolio-engine.js"></script>
+    <script type="module" src="assets/personal-lab.js"></script>
+    <script src="assets/site-polish.js"></script>
 </body>
 </html>
