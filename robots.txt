@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /warroom
+Disallow: /graveyard
+Disallow: /unfiltered
 
 Sitemap: https://utkarshrampal.com/sitemap.xml
-
