@@ -4,7 +4,7 @@ const SECRET_PAGES = [
   { key: '3', label: 'UNFILTERED', desc: 'takes & contrarian bets', route: '/unfiltered', password: 'CHANGEME' },
 ];
 
-const TRIGGER_KEYWORD = 'opensesame';
+const TRIGGER_KEYWORD = 'utkarsh';
 
 (function () {
   const maxBufferLength = TRIGGER_KEYWORD.length;
