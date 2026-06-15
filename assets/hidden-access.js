@@ -179,12 +179,16 @@ const TRIGGER_KEYWORD = 'opensesame';
     passwordInput.focus();
   }
 
-  document.addEventListener('keydown', (event) => {
+  function handleKeywordEvent(event) {
     if (overlay || isTypingTarget(document.activeElement) || event.metaKey || event.ctrlKey || event.altKey) {
       return;
     }
 
     if (event.key.length !== 1) return;
+    if (!/^[a-z0-9]$/i.test(event.key)) {
+      resetBufferSoon();
+      return;
+    }
 
     buffer = `${buffer}${event.key.toLowerCase()}`.slice(-maxBufferLength);
     resetBufferSoon();
@@ -194,5 +198,11 @@ const TRIGGER_KEYWORD = 'opensesame';
       buffer = '';
       openOverlay();
     }
-  });
+  }
+
+  window.addEventListener('keydown', handleKeywordEvent, true);
+
+  if (new URLSearchParams(window.location.search).get('access') === TRIGGER_KEYWORD) {
+    window.setTimeout(openOverlay, 0);
+  }
 })();
