@@ -19,6 +19,14 @@ const TRIGGER_KEYWORD = 'utkarsh';
   let overlayKeyHandler = null;
   let brandClickTimer = null;
 
+  function loadMobileStylesheet() {
+    if (document.querySelector('link[href$="assets/mobile.css"]')) return;
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = 'assets/mobile.css';
+    document.head.appendChild(link);
+  }
+
   function isTypingTarget(element) {
     if (!element) return false;
     const tagName = element.tagName;
@@ -201,6 +209,7 @@ const TRIGGER_KEYWORD = 'utkarsh';
     }
   }
 
+  loadMobileStylesheet();
   window.addEventListener('keydown', handleKeywordEvent, true);
 
   const brandTrigger = document.querySelector('.os-brand');
