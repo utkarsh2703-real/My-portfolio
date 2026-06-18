@@ -7,6 +7,7 @@
     <title>Warroom</title>
     <link rel="stylesheet" href="/assets/hidden-access.css">
     <link rel="stylesheet" href="/assets/mobile.css">
+    <link rel="stylesheet" href="/assets/warroom-kanban.css">
     <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
 </head>
 <body class="secret-page">
@@ -111,6 +112,87 @@
                 </article>
             </div>
         </section>
+
+        <section class="wr-mission-board" aria-labelledby="wr-mission-title" data-wr-root>
+            <div class="wr-topbar">
+                <div>
+                    <div class="wr-label">// MISSION BOARD</div>
+                    <h2 class="wr-title" id="wr-mission-title">Execution Queue</h2>
+                    <p class="wr-tagline">Hard deadlines. No excuses. No extensions.</p>
+                </div>
+
+                <aside class="wr-timer" aria-label="Focus timer">
+                    <div class="wr-timer-label">// FOCUS TIMER</div>
+                    <div class="wr-countdown" data-wr-timer>25:00</div>
+                    <div class="wr-timer-actions">
+                        <button class="wr-button" type="button" data-wr-start>[ ▶ START ]</button>
+                        <button class="wr-button" type="button" data-wr-reset>[ ■ RESET ]</button>
+                    </div>
+                    <div class="wr-session-dots" aria-label="Completed focus sessions">
+                        <span class="wr-dot" data-wr-dot="0"></span>
+                        <span class="wr-dot" data-wr-dot="1"></span>
+                        <span class="wr-dot" data-wr-dot="2"></span>
+                        <span class="wr-dot" data-wr-dot="3"></span>
+                    </div>
+                    <div class="wr-session-label" data-wr-session-label>// SESSION 1 OF 4</div>
+                </aside>
+            </div>
+
+            <div class="wr-board" data-wr-board></div>
+
+            <div class="wr-modal-backdrop" data-wr-modal>
+                <div class="wr-modal" role="dialog" aria-modal="true" aria-labelledby="wr-modal-title">
+                    <h3 class="wr-modal-title" id="wr-modal-title">// COMMIT NEW CARD</h3>
+                    <form class="wr-form" data-wr-form>
+                        <div class="wr-field">
+                            <label class="wr-field-label" for="wr-task-name">// TASK NAME</label>
+                            <input class="wr-input" id="wr-task-name" name="title" type="text" required>
+                        </div>
+                        <div class="wr-field">
+                            <label class="wr-field-label" for="wr-task-desc">// DESCRIPTION</label>
+                            <textarea class="wr-textarea" id="wr-task-desc" name="desc"></textarea>
+                        </div>
+                        <div class="wr-form-grid">
+                            <div class="wr-field">
+                                <label class="wr-field-label" for="wr-task-deadline">// HARD DEADLINE</label>
+                                <input class="wr-input" id="wr-task-deadline" name="deadline" type="date" required>
+                            </div>
+                            <div class="wr-field">
+                                <label class="wr-field-label" for="wr-task-reversible">// REVERSIBILITY</label>
+                                <select class="wr-select" id="wr-task-reversible" name="reversibility">
+                                    <option value="none">none</option>
+                                    <option value="cheap">cheap</option>
+                                    <option value="expensive">expensive</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="wr-form-grid">
+                            <div class="wr-field">
+                                <label class="wr-field-label" for="wr-task-blast">// BLAST RADIUS</label>
+                                <select class="wr-select" id="wr-task-blast" name="blast">
+                                    <option value="0">0</option>
+                                    <option value="1-2">1-2</option>
+                                    <option value="3+">3+</option>
+                                </select>
+                            </div>
+                            <div class="wr-field">
+                                <div class="wr-range-row">
+                                    <label class="wr-field-label" for="wr-task-confidence">// CONFIDENCE</label>
+                                    <span data-wr-confidence-preview>70%</span>
+                                </div>
+                                <input class="wr-range" id="wr-task-confidence" name="confidence" type="range" min="10" max="100" step="5" value="70">
+                            </div>
+                        </div>
+                        <div class="wr-error" data-wr-error></div>
+                        <div class="wr-modal-actions">
+                            <button class="wr-button" type="submit">[ COMMIT CARD ]</button>
+                            <button class="wr-button" type="button" data-wr-cancel>[ ABORT ]</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
+    <script src="/assets/warroom-kanban.js"></script>
 </body>
 </html>
