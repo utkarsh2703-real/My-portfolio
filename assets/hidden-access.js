@@ -17,6 +17,7 @@ const TRIGGER_KEYWORD = 'utkarsh';
   let labelLine = null;
   let pageButtons = [];
   let overlayKeyHandler = null;
+  let brandClickTimer = null;
 
   function isTypingTarget(element) {
     if (!element) return false;
@@ -201,6 +202,27 @@ const TRIGGER_KEYWORD = 'utkarsh';
   }
 
   window.addEventListener('keydown', handleKeywordEvent, true);
+
+  const brandTrigger = document.querySelector('.os-brand');
+  if (brandTrigger) {
+    brandTrigger.addEventListener('click', (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      event.preventDefault();
+
+      if (brandClickTimer) {
+        window.clearTimeout(brandClickTimer);
+        brandClickTimer = null;
+        openOverlay();
+        return;
+      }
+
+      brandClickTimer = window.setTimeout(() => {
+        brandClickTimer = null;
+        window.location.assign(brandTrigger.href);
+      }, 320);
+    });
+  }
 
   if (new URLSearchParams(window.location.search).get('access') === TRIGGER_KEYWORD) {
     window.setTimeout(openOverlay, 0);
