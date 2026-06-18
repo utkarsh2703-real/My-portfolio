@@ -276,3 +276,198 @@ body.secret-page {
     font-size: 15px;
     line-height: 1.7;
 }
+
+.warroom-shell {
+    width: min(1040px, 100%);
+}
+
+.warroom-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.36fr);
+    gap: 24px;
+    align-items: end;
+}
+
+.warroom-status-panel {
+    min-height: 120px;
+    border: 1px solid rgba(0, 255, 65, 0.18);
+    background:
+        linear-gradient(90deg, rgba(0, 255, 65, 0.07) 1px, transparent 1px) 0 0 / 18px 18px,
+        linear-gradient(rgba(0, 255, 65, 0.07) 1px, transparent 1px) 0 0 / 18px 18px,
+        rgba(0, 255, 65, 0.035);
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 8px;
+}
+
+.warroom-status-panel span:last-of-type,
+.learning-stats span {
+    color: rgba(0, 255, 65, 0.52);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.warroom-status-panel strong {
+    font-size: 18px;
+    line-height: 1.05;
+}
+
+.warroom-pulse {
+    width: 10px;
+    height: 10px;
+    background: #00ff41;
+    box-shadow: 0 0 18px rgba(0, 255, 65, 0.72);
+    animation: warroom-pulse 1.4s step-end infinite;
+}
+
+.learning-console {
+    margin-top: 34px;
+    border-top: 1px solid rgba(0, 255, 65, 0.18);
+    padding-top: 26px;
+}
+
+.learning-console-topline {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: end;
+    margin-bottom: 18px;
+}
+
+.learning-console h2 {
+    margin: 0;
+    font-size: clamp(26px, 5vw, 46px);
+    line-height: 0.95;
+}
+
+.learning-stats {
+    min-width: 190px;
+    border: 1px solid rgba(0, 255, 65, 0.16);
+    padding: 12px;
+    display: grid;
+    gap: 7px;
+    text-align: right;
+    background: rgba(0, 255, 65, 0.04);
+}
+
+.learning-track {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    counter-reset: topic;
+}
+
+.learning-topic {
+    min-height: 190px;
+    border: 1px solid rgba(0, 255, 65, 0.14);
+    background:
+        linear-gradient(135deg, rgba(0, 255, 65, 0.09), transparent 42%),
+        rgba(0, 0, 0, 0.24);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.learning-topic::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 0%, rgba(0, 255, 65, 0.18), transparent 34%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.18s ease;
+}
+
+.learning-topic:hover::before,
+.learning-topic.is-active::before {
+    opacity: 1;
+}
+
+.learning-topic span,
+.learning-topic h3,
+.learning-topic p,
+.topic-meter {
+    position: relative;
+    z-index: 1;
+}
+
+.learning-topic span {
+    width: fit-content;
+    color: rgba(0, 255, 65, 0.5);
+    border-bottom: 1px solid rgba(0, 255, 65, 0.24);
+    padding-bottom: 4px;
+    margin-bottom: 16px;
+    font-size: 12px;
+}
+
+.learning-topic h3 {
+    margin: 0;
+    color: #00ff41;
+    font-size: 18px;
+    line-height: 1.12;
+    letter-spacing: 0;
+}
+
+.learning-topic p {
+    margin-top: 14px;
+    color: rgba(0, 255, 65, 0.62);
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.topic-meter {
+    height: 5px;
+    margin-top: 18px;
+    background: rgba(0, 255, 65, 0.11);
+}
+
+.topic-meter::before {
+    content: "";
+    display: block;
+    width: var(--level);
+    height: 100%;
+    background: #00ff41;
+    box-shadow: 0 0 18px rgba(0, 255, 65, 0.62);
+}
+
+@keyframes warroom-pulse {
+    50% {
+        opacity: 0.28;
+    }
+}
+
+@media (max-width: 860px) {
+    .warroom-hero,
+    .learning-console-topline {
+        grid-template-columns: 1fr;
+        display: grid;
+    }
+
+    .learning-stats {
+        text-align: left;
+    }
+
+    .learning-track {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 560px) {
+    body.secret-page {
+        padding: 14px;
+    }
+
+    .learning-track {
+        grid-template-columns: 1fr;
+    }
+
+    .learning-topic {
+        min-height: 160px;
+    }
+}
