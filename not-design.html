@@ -3,98 +3,93 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Not Design Stuff - Utkarsh Rampal</title>
-  <meta name="description" content="Not Design Stuff by Utkarsh Rampal - Projects, experiments, and creative work beyond traditional design boundaries.">
-  <meta name="author" content="Utkarsh Rampal">
-  <meta property="og:title" content="Not Design Stuff - Utkarsh Rampal">
-  <meta property="og:description" content="Not Design Stuff by Utkarsh Rampal - Projects and experiments beyond design.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://utkarshrampal.com/not-design.html">
+  <title>Life Beyond Code — Utkarsh Rampal</title>
+  <meta name="description" content="Off-screen life by Utkarsh Rampal — Cooking, movement, sketching, and creative side quests." />
   <link rel="canonical" href="https://utkarshrampal.com/not-design.html" />
-  <meta property="og:image" content="https://utkarshrampal.com/assets/My-Image.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://utkarshrampal.com/assets/My-Image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/hidden-access.css" />
 </head>
 <body>
-  <header class="header">
-    <div class="nav-left">
-      <span class="logo">UTKARSHRAMPAL.COM</span>
-    </div>
-    <div class="nav-right">
-      <a href="index.html" class="nav-link">HOME</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="wordmark" href="index.html">
+        <span class="wordmark-dot" aria-hidden="true"></span>
+        <span>Utkarsh Rampal</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="books.html">Books</a>
+        <a href="quotes.html">Quotes</a>
+        <a href="not-design.html" class="active">Life</a>
+      </nav>
+
+      <a class="nav-cta" href="https://www.linkedin.com/in/utkarsh-rampal-897a991a6/" target="_blank" rel="noopener">
+        <span>Say hello</span>
+        <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </header>
 
-  <main class="main-content">
-    <!-- Section 1: Food -->
-    <section class="browser-window ndw ndw-orange" style="top: 80px; left: 60px; width: 1050px;">
-      <div class="browser-header">
-        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
-        <div class="browser-tabs"><span class="tab">FOOD</span><span class="tab-divider">GALLERY</span><span class="tab-divider">VIEW</span></div>
-      </div>
-      <div class="browser-content">
-        <h3 class="nd-title">I'M INTO FOOD</h3>
-        <p class="nd-desc">I mostly enjoy cooking meals for my friends and family, but I also write recipes. Drop your images into the gallery below.</p>
-        <div class="nd-gallery" data-gallery="food">
-          <!-- Add 8–10 <img src="assets/your-file.png" alt="..."/> here -->
-        </div>
+  <main class="wrap">
+    <section class="hero" style="padding-bottom: 32px;">
+      <p class="hero-kicker">04 / Off-Screen</p>
+      <div class="hero-top" style="margin-bottom: 0;">
+        <h1 class="hero-headline" style="font-size: clamp(2.4rem, 5.8vw, 4.4rem);">
+          Life beyond the <span class="italic-serif">screen.</span>
+        </h1>
+        <p class="hero-intro">
+          Cooking, movement, sketching, and the everyday texture that keeps my thinking grounded.
+        </p>
       </div>
     </section>
 
-    <!-- Section 2: Motion -->
-    <section class="browser-window ndw ndw-orange" style="top: 360px; left: 80px; width: 1020px;">
-      <div class="browser-header">
-        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
-        <div class="browser-tabs"><span class="tab">MOTION</span><span class="tab-divider">GALLERY</span></div>
-      </div>
-      <div class="browser-content">
-        <h3 class="nd-title">I ALSO LIKE BEING IN MOTION</h3>
-        <p class="nd-desc">Hiking, climbing, surfing — add photos to the strip below.</p>
-        <div class="nd-gallery" data-gallery="motion"></div>
-      </div>
-    </section>
-
-    <!-- Section 3: Drawing/Painting -->
-    <section class="browser-window ndw ndw-green" style="top: 640px; left: 120px; width: 980px;">
-      <div class="browser-header">
-        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
-        <div class="browser-tabs"><span class="tab">ART</span><span class="tab-divider">SKETCHES</span></div>
-      </div>
-      <div class="browser-content">
-        <h3 class="nd-title">I USED TO DRAW AND PAINT</h3>
-        <p class="nd-desc">Old sketchbook/paintings – add them here when you have them.</p>
-        <div class="nd-gallery" data-gallery="art"></div>
-      </div>
-    </section>
-
-    <!-- Section 4: Stories/Instagram -->
-    <section class="browser-window ndw ndw-blue" style="top: 980px; left: 100px; width: 1000px;">
-      <div class="browser-header">
-        <div class="browser-controls"><span class="control red"></span><span class="control yellow"></span><span class="control green"></span></div>
-        <div class="browser-tabs"><span class="tab">STORIES</span><span class="tab-divider">GALLERY</span></div>
-      </div>
-      <div class="browser-content">
-        <h3 class="nd-title">& I SHARE THE REST OF MY NONSENSE ON MY STORIES</h3>
-        <p class="nd-desc">Personal life bits go here. Add your screenshots/photos below.</p>
-        <div class="nd-gallery" data-gallery="stories"></div>
+    <section class="section" style="padding-top: 12px;">
+      <div class="editorial-cards">
+        <article class="editorial-card">
+          <p class="spread-kicker">01 / Culinary</p>
+          <h2 class="spread-title" style="font-size: 1.65rem;">I'm into food</h2>
+          <p class="spread-desc" style="margin-bottom: 0;">
+            I mostly enjoy cooking meals for my friends and family, experimenting with flavors, and writing down recipes worth making twice.
+          </p>
+        </article>
+        <article class="editorial-card">
+          <p class="spread-kicker">02 / Outdoors</p>
+          <h2 class="spread-title" style="font-size: 1.65rem;">Always in motion</h2>
+          <p class="spread-desc" style="margin-bottom: 0;">
+            Hiking, climbing, and staying physically active — half my best architectural fixes happen away from the desk.
+          </p>
+        </article>
+        <article class="editorial-card">
+          <p class="spread-kicker">03 / Craft</p>
+          <h2 class="spread-title" style="font-size: 1.65rem;">Drawing &amp; painting</h2>
+          <p class="spread-desc" style="margin-bottom: 0;">
+            Old sketchbooks and paintings still shape how I see layout, spacing, and visual restraint in software.
+          </p>
+        </article>
+        <article class="editorial-card">
+          <p class="spread-kicker">04 / Social</p>
+          <h2 class="spread-title" style="font-size: 1.65rem;">The rest on Instagram</h2>
+          <p class="spread-desc">
+            Day-to-day moments, half-baked builds, and life snapshots live over on my stories.
+          </p>
+          <a class="spread-action" href="https://www.instagram.com/utkarsh.rampal" target="_blank" rel="noopener">@utkarsh.rampal ↗</a>
+        </article>
       </div>
     </section>
   </main>
 
-  <script>
-    // Simple helper to make image strips with consistent sizing once you drop assets in
-    document.querySelectorAll('.nd-gallery').forEach(g => {
-      g.style.display = 'grid';
-      g.style.gridAutoFlow = 'column';
-      g.style.gridAutoColumns = '140px';
-      g.style.gap = '16px';
-      g.style.alignItems = 'center';
-      g.style.overflowX = 'auto';
-      g.style.padding = '8px 0';
-    });
-  </script>
+  <footer class="site-footer">
+    <div class="wrap footer-meta" style="border-top: none; padding-top: 0;">
+      <a href="index.html">← BACK TO HOME</a>
+      <span>UTKARSHRAMPAL.COM</span>
+    </div>
+  </footer>
+
+  <script src="assets/hidden-access.js"></script>
 </body>
 </html>
-
